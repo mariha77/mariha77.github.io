@@ -1,0 +1,31 @@
+{
+  "mode": "implement",
+  "objective": "Build a full Portfolio website for Mariha Tabassum with Home Page, Work Experience, Education, Extra Curriculum Activities, and Research Portfolio, with Java & AI skills, CV download dropdown, and customized color palette (#FFF5E4, #FFE3E1, #FFD1D1, #FF9494) compatible with GitHub Pages.",
+  "risk": "medium",
+  "budget": "balanced",
+  "allowed_write_scope": [],
+  "acceptance_criteria": [
+    {
+      "id": "AC1",
+      "statement": "Portfolio contains Home Page, Work Experience, Education, Extra Curriculum Activities, Research Portfolio"
+    },
+    {
+      "id": "AC2",
+      "statement": "Home page row 1 contains summary on left, picture + current role/job role + CV download dropdown (Researcher CV, AI Engineering CV, Java Spring Boot CV) on right"
+    },
+    {
+      "id": "AC3",
+      "statement": "Home page row 2 contains Java development and AI engineering / researcher skills in boxes"
+    },
+    {
+      "id": "AC4",
+      "statement": "Color palette matches #FFF5E4, #FFE3E1, #FFD1D1, #FF9494"
+    },
+    {
+      "id": "AC5",
+      "statement": "Static frontend framework usable for GitHub Pages"
+    }
+  ],
+  "non_goals": [],
+  "verification": "targeted"
+}

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE3E1" />
+      <stop offset="100%" stop-color="#FFD1D1" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9494" />
+      <stop offset="100%" stop-color="#E86B6B" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCE1D4" />
+      <stop offset="100%" stop-color="#F2C8B5" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#2D2424" flood-opacity="0.12" />
+    </filter>
+  </defs>
+
+  <!-- Background Circle -->
+  <rect width="400" height="400" rx="200" fill="url(#bgGrad)" />
+  <circle cx="200" cy="200" r="190" fill="none" stroke="#FF9494" stroke-width="4" stroke-dasharray="8 6" opacity="0.6" />
+
+  <!-- Background Tech/Research Circles & Dots -->
+  <circle cx="80" cy="100" r="14" fill="#FF9494" opacity="0.25" />
+  <circle cx="320" cy="120" r="20" fill="#FF9494" opacity="0.2" />
+  <circle cx="310" cy="280" r="12" fill="#FF9494" opacity="0.3" />
+
+  <!-- Shoulders & Coat/Blazer -->
+  <path d="M 90 380 C 100 290, 160 260, 200 265 C 240 260, 300 290, 310 380 Z" fill="#2D2424" />
+  <!-- Lapel/Collar -->
+  <path d="M 160 265 L 200 340 L 240 265 L 215 260 L 200 290 L 185 260 Z" fill="url(#accentGrad)" />
+  <!-- Blouse / Inner shirt -->
+  <polygon points="185,260 200,290 215,260 200,270" fill="#FFF5E4" />
+
+  <!-- Neck -->
+  <rect x="180" y="210" width="40" height="60" rx="10" fill="url(#skinGrad)" />
+
+  <!-- Hair Back -->
+  <path d="M 110 200 C 105 130, 140 70, 200 70 C 260 70, 295 130, 290 200 C 285 260, 280 290, 260 300 C 240 250, 260 210, 255 180 C 245 160, 155 160, 145 180 C 140 210, 160 250, 140 300 C 120 290, 115 260, 110 200 Z" fill="#1E1919" />
+
+  <!-- Face -->
+  <ellipse cx="200" cy="180" rx="55" ry="65" fill="url(#skinGrad)" filter="url(#shadow)" />
+
+  <!-- Hair Front Bangs / Flow -->
+  <path d="M 145 160 C 150 120, 175 90, 200 90 C 235 90, 260 120, 260 160 C 240 130, 210 130, 200 145 C 190 130, 160 130, 145 160 Z" fill="#1E1919" />
+
+  <!-- Modern Glasses (Smart researcher look) -->
+  <rect x="155" y="160" width="38" height="28" rx="8" fill="none" stroke="#2D2424" stroke-width="3.5" />
+  <rect x="207" y="160" width="38" height="28" rx="8" fill="none" stroke="#2D2424" stroke-width="3.5" />
+  <line x1="193" y1="172" x2="207" y2="172" stroke="#2D2424" stroke-width="3.5" />
+  <path d="M 155 168 L 145 164" stroke="#2D2424" stroke-width="3" />
+  <path d="M 245 168 L 255 164" stroke="#2D2424" stroke-width="3" />
+
+  <!-- Eyes behind glasses -->
+  <circle cx="174" cy="174" r="5" fill="#2D2424" />
+  <circle cx="176" cy="172" r="1.5" fill="#FFF5E4" />
+  <circle cx="226" cy="174" r="5" fill="#2D2424" />
+  <circle cx="228" cy="172" r="1.5" fill="#FFF5E4" />
+
+  <!-- Eyebrows -->
+  <path d="M 158 153 Q 174 148 188 152" fill="none" stroke="#1E1919" stroke-width="3" stroke-linecap="round" />
+  <path d="M 212 152 Q 226 148 242 153" fill="none" stroke="#1E1919" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Nose -->
+  <path d="M 200 178 Q 203 190 197 195" fill="none" stroke="#DCA28D" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Smile -->
+  <path d="M 188 212 Q 200 224 212 212" fill="none" stroke="#C45A5A" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Subtle Blush -->
+  <ellipse cx="162" cy="195" rx="8" ry="4" fill="#FF9494" opacity="0.45" />
+  <ellipse cx="238" cy="195" rx="8" ry="4" fill="#FF9494" opacity="0.45" />
+
+  <!-- Tech Symbol: Java Coffee Bean / AI Neural node badge -->
+  <g transform="translate(290, 290)">
+    <circle cx="25" cy="25" r="28" fill="#FFF5E4" stroke="#FF9494" stroke-width="3" filter="url(#shadow)" />
+    <!-- AI Brain / Sparkle Icon -->
+    <path d="M 25 14 L 27 21 L 34 23 L 28 27 L 30 34 L 25 29 L 20 34 L 22 27 L 16 23 L 23 21 Z" fill="#FF9494" />
+  </g>
+</svg>

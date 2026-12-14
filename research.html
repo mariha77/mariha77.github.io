@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Research Portfolio - Mariha Tabassum. Peer-reviewed papers in RAG architectures, natural language processing, and model evaluation.">
+  <title>Research Portfolio | Mariha Tabassum - Researcher | Junior Software Engineer (Java)</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/images/MyPhoto.jpg">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header" role="banner">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Mariha Tabassum Home">
+        <img src="assets/images/MyPhoto.jpg" alt="Mariha Tabassum" class="brand-avatar-mini">
+        <span>Mariha Tabassum<span class="brand-dot">.</span></span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav role="navigation" aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link"><i data-lucide="home" style="width: 16px; height: 16px;"></i> Home</a></li>
+          <li><a href="experience.html" class="nav-link"><i data-lucide="briefcase" style="width: 16px; height: 16px;"></i> Work Experience</a></li>
+          <li><a href="education.html" class="nav-link"><i data-lucide="graduation-cap" style="width: 16px; height: 16px;"></i> Education</a></li>
+          <li><a href="activities.html" class="nav-link"><i data-lucide="sparkles" style="width: 16px; height: 16px;"></i> Activities</a></li>
+          <li><a href="research.html" class="nav-link active"><i data-lucide="book-marked" style="width: 16px; height: 16px;"></i> Research</a></li>
+        </ul>
+      </nav>
+
+      <!-- Far Right Positioned Let's Connect Action -->
+      <div class="nav-actions">
+        <a href="contact.html" class="nav-connect-btn" aria-label="Let's Connect">
+          <i data-lucide="mail" style="width: 15px; height: 15px;"></i>
+          <span>Let's Connect</span>
+        </a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <section class="page-banner-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag-pill">Scholarly Publications</span>
+          <h1 class="page-main-title">Research Portfolio</h1>
+          <p class="section-subtitle">Investigating retrieval-augmented generation (RAG) reliability, confidence calibration, dense passage retrieval, and transformer model efficiency.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-research" aria-label="Research Papers List">
+      <div class="container">
+        <div id="research-content-container">
+          <!-- Dynamically populated by assets/js/research.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Site Footer Container -->
+  <div id="site-footer-container"></div>
+
+  <!-- Scripts -->
+  <script src="assets/js/portfolio-data.js"></script>
+  <script src="assets/js/nav.js"></script>
+  <script src="assets/js/research.js"></script>
+</body>
+</html>

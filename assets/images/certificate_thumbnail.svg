@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <defs>
+    <linearGradient id="certBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBF9F5" />
+      <stop offset="100%" stop-color="#EFECE6" />
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <!-- Border & Paper Background -->
+  <rect x="5" y="5" width="390" height="240" rx="8" fill="url(#certBg)" stroke="#CBD5E1" stroke-width="2" filter="url(#shadow)" />
+  <rect x="14" y="14" width="372" height="222" rx="4" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4,2" />
+
+  <!-- Corner Flourishes -->
+  <circle cx="22" cy="22" r="3" fill="#64748B" />
+  <circle cx="378" cy="22" r="3" fill="#64748B" />
+  <circle cx="22" cy="228" r="3" fill="#64748B" />
+  <circle cx="378" cy="228" r="3" fill="#64748B" />
+
+  <!-- Certificate Heading -->
+  <text x="200" y="52" font-family="'Cinzel', Georgia, serif" font-size="20" font-weight="700" fill="#1E293B" text-anchor="middle" letter-spacing="1">Certificate of Internship</text>
+  <text x="200" y="70" font-family="-apple-system, sans-serif" font-size="10" font-style="italic" fill="#64748B" text-anchor="middle">PROUDLY PRESENTED TO</text>
+
+  <!-- Recipient Name -->
+  <text x="200" y="105" font-family="'Brush Script MT', 'Dancing Script', Georgia, cursive" font-size="28" font-weight="600" fill="#0F172A" text-anchor="middle">Mariha Tabassum</text>
+  <line x1="100" y1="112" x2="300" y2="112" stroke="#CBD5E1" stroke-width="1" />
+
+  <!-- Award Text -->
+  <text x="200" y="132" font-family="-apple-system, sans-serif" font-size="9.5" fill="#475569" text-anchor="middle">for successfully completing the software engineering internship program at</text>
+  <text x="200" y="147" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" fill="#1E3A8A" text-anchor="middle">Nano Information Technology (Nanosoft)</text>
+  <text x="200" y="161" font-family="-apple-system, sans-serif" font-size="9" fill="#64748B" text-anchor="middle">Tenure: October 2025 – January 2026 &bull; Satarkul, Badda, Dhaka</text>
+
+  <!-- Official Seal -->
+  <circle cx="200" cy="198" r="18" fill="#F8FAFC" stroke="#9333EA" stroke-width="1.5" stroke-dasharray="3,1" />
+  <circle cx="200" cy="198" r="14" fill="#9333EA" fill-opacity="0.12" />
+  <text x="200" y="196" font-family="-apple-system, sans-serif" font-size="6.5" font-weight="700" fill="#9333EA" text-anchor="middle">OFFICIAL</text>
+  <text x="200" y="204" font-family="-apple-system, sans-serif" font-size="6.5" font-weight="700" fill="#9333EA" text-anchor="middle">SEAL</text>
+
+  <!-- Signatures -->
+  <line x1="60" y1="202" x2="140" y2="202" stroke="#94A3B8" stroke-width="1" />
+  <text x="100" y="214" font-family="-apple-system, sans-serif" font-size="8.5" font-weight="600" fill="#475569" text-anchor="middle">Manager</text>
+
+  <line x1="260" y1="202" x2="340" y2="202" stroke="#94A3B8" stroke-width="1" />
+  <text x="300" y="214" font-family="-apple-system, sans-serif" font-size="8.5" font-weight="600" fill="#475569" text-anchor="middle">CEO &amp; Managing Director</text>
+</svg>
